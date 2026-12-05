@@ -1,7 +1,7 @@
 export default {
-    nombre: 'meowl',
-    nombre2: 'meowl bot',
-    prefix: '#',
+    nombre: 'Gato man',
+    nombre2: 'Gato man Pro',
+    prefix: '.',
     banner: 'https://raw.githubusercontent.com/JTxs00/db/main/1785685103656.jpeg',
     botowner: '5492645746772',
     owner: ['5492645576493', '542645576493', '5219992042946'],
